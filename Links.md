@@ -1,0 +1,1 @@
+http://floitsch.blogspot.de/2012/03/optimizing-for-v8-introduction.html

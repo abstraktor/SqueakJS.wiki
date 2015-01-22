@@ -1,4 +1,5 @@
-## After implementing Peephole optimization for PUSH, PUSH, NumericOP
+## After implementing Peephole optimization for PUSH, PUSH, NumericOP 
+Commit [015a14d](https://github.com/abstraktor/SqueakJS/commit/015a14d6b2f5cb390feeb50834bf1f279ee8aa0f)
 
 
 ### Without Patch (1st run)

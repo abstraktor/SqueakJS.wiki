@@ -1,6 +1,7 @@
 # Before
 
-```draw: (time 4726 number 16 )
+```
+draw: (time 4726 number 16 )
 fib: (time 3526 number 26 )
 fill: (time 1499 repeats 16 )
 tiny: 9919404 bytecodes/sec; 148947 sends/sec
@@ -34,9 +35,11 @@ fill: (time 936 repeats 16 )
 tiny: 10025062 bytecodes/sec; 154541 sends/sec
 blt: (time 2320 repeats 1024 )
 richards: (time 28116 number 2 )
-prims: (time 410 number 8 )````
+prims: (time 410 number 8 )
+```
 # After
-```draw: (time 3240 number 16 )
+```
+draw: (time 3240 number 16 )
 fib: (time 504 number 26 )
 fill: (time 128 repeats 16 )
 tiny: 59757236 bytecodes/sec; 814942 sends/sec
@@ -70,4 +73,5 @@ fill: (time 144 repeats 16 )
 tiny: 70796460 bytecodes/sec; 843689 sends/sec
 blt: (time 784 repeats 1024 )
 richards: (time 5842 number 2 )
-prims: (time 55 number 8 )```
+prims: (time 55 number 8 )
+```

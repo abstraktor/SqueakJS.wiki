@@ -10,7 +10,7 @@ d0,7c,0				38		send return
 e0,7c,0				36		send return
 7d,cb,87			28		blockreturn do pop
 76,b0,81			25		push numericop store
-73,c6,a8			25		push === long conditional jump
+73,c6,a8			25		pushNil === long conditional jump // "jumpIfNil"
 90,72,ac			24		sjump push long conditional jump
 11,76,b0			23		pushtemp push numeric
 76,b0,82			23		push numeric pop into

@@ -1,41 +1,41 @@
 # Before
 
 ```
-draw: (time 4726 number 16 )
-fib: (time 3526 number 26 )
-fill: (time 1499 repeats 16 )
-tiny: 9919404 bytecodes/sec; 148947 sends/sec
-blt: (time 2534 repeats 1024 )
-richards: (time 26882 number 2 )
-prims: (time 401 number 8 )
-draw: (time 3807 number 16 )
-fib: (time 3429 number 26 )
-fill: (time 1067 repeats 16 )
-tiny: 9340338 bytecodes/sec; 147320 sends/sec
-blt: (time 2164 repeats 1024 )
-richards: (time 26536 number 2 )
-prims: (time 433 number 8 )
-draw: (time 3871 number 16 )
-fib: (time 2525 number 26 )
-fill: (time 926 repeats 16 )
-tiny: 10349288 bytecodes/sec; 157448 sends/sec
-blt: (time 2170 repeats 1024 )
-richards: (time 26918 number 2 )
-prims: (time 399 number 8 )
-draw: (time 3802 number 16 )
-fib: (time 2590 number 26 )
-fill: (time 928 repeats 16 )
-tiny: 9975062 bytecodes/sec; 151456 sends/sec
-blt: (time 2149 repeats 1024 )
-richards: (time 26964 number 2 )
-prims: (time 410 number 8 )
-draw: (time 3923 number 16 )
-fib: (time 2616 number 26 )
-fill: (time 936 repeats 16 )
-tiny: 10025062 bytecodes/sec; 154541 sends/sec
-blt: (time 2320 repeats 1024 )
-richards: (time 28116 number 2 )
-prims: (time 410 number 8 )
+draw: (time 5717 number 16 )
+fib: (time 2436 number 26 )
+fill: (time 1054 repeats 16 )
+tiny: 12658227 bytecodes/sec; 148858 sends/sec
+blt: (time 2195 repeats 1024 )
+richards: (time 31493 number 2 )
+prims: (time 377 number 8 )
+draw: (time 3998 number 16 )
+fib: (time 2325 number 26 )
+fill: (time 1023 repeats 16 )
+tiny: 11527377 bytecodes/sec; 160254 sends/sec
+blt: (time 2100 repeats 1024 )
+richards: (time 26142 number 2 )
+prims: (time 353 number 8 )
+draw: (time 3662 number 16 )
+fib: (time 2345 number 26 )
+fill: (time 971 repeats 16 )
+tiny: 11773362 bytecodes/sec; 146818 sends/sec
+blt: (time 2151 repeats 1024 )
+richards: (time 26637 number 2 )
+prims: (time 333 number 8 )
+draw: (time 3750 number 16 )
+fib: (time 2383 number 26 )
+fill: (time 999 repeats 16 )
+tiny: 11396011 bytecodes/sec; 164265 sends/sec
+blt: (time 2172 repeats 1024 )
+richards: (time 26167 number 2 )
+prims: (time 350 number 8 )
+draw: (time 3679 number 16 )
+fib: (time 2465 number 26 )
+fill: (time 1029 repeats 16 )
+tiny: 11869436 bytecodes/sec; 172065 sends/sec
+blt: (time 2065 repeats 1024 )
+richards: (time 25813 number 2 )
+prims: (time 340 number 8 )
 ```
 # After
 ```

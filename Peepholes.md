@@ -31,7 +31,7 @@ d0,87,78			19		rd0 pop push
 10,85,20			18		pushtemp r85 r20
 9a,70,d0			18		r9a push rd0
 7c,2e,b6			18		push r2e rb6
-73,c6,99			18		push === scjump
+73,c6,99			18		push === scjump // "shortJumpIfNotNil"
 70,10,11			18		push pushtemp pushtemp
 75,75,bb			17		push push advanced numeric
 90,72,7c			17		sjump push push

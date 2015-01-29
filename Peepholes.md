@@ -15,7 +15,6 @@ e0,7c,0				36		send return
 11,76,b0			23		pushtemp push numeric
 76,b0,82			23		push numeric pop into
 10,e0,7c			22		pushtemp re0 push
-```
 70,10,85			22		push pushtemp r85
 76,b0,6a			21		push numeric r6a
 b6,90,72			21		rb6 sjump push
@@ -51,3 +50,4 @@ b4,90,72			14		rb4 sjump push
 76,b0,6c			14		push numeric r6c
 e0,87,78			14		re0 pop push
 b2,90,72			14		rb2 sjump push
+```

@@ -12,3 +12,12 @@
 - Mr. aleph (Nils)
 - Tim nach Benchmark-Daten fragen (Basti) (!)
 - Slides: Intro (Nils)
+
+
+# notes für den talk
+- 25min Zeit
+- 1 folie erinnerung
+- konkret mit code: was habt ihr gemacht?
+- benchmarks
+- über konzepte haben wir geredet, jetzt geht es darum, wie es aussieht
+- hydra: fibonacci vor peephole und nach peephole

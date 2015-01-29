@@ -15,7 +15,7 @@ e0,7c,0				36		send return
 11,76,b0			23		pushtemp push numeric
 76,b0,82			23		push numeric pop into
 10,e0,7c			22		pushtemp re0 push
-70,10,85			22		push pushtemp r85
+70,10,85			22		push pushtemp singleExtendedSendToSuper
 76,b0,6a			21		push numeric r6a
 b6,90,72			21		rb6 sjump push
 87,78,2e			20		pop push loadLiteral
@@ -28,7 +28,7 @@ d0,87,78			19		rd0 pop push
 70,d0,7c			19		push rd0 push
 76,b0,c0			19		push numeric rc0
 12,76,b0			18		r12 push numeric
-10,85,20			18		pushtemp r85 r20
+10,85,20			18		pushtemp singleExtendedSendToSuper r20
 9a,70,d0			18		r9a push rd0
 7c,2e,b6			18		push r2e rb6
 73,c6,99			18		push === scjump // "shortJumpIfNotNil"

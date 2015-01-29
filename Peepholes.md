@@ -18,7 +18,7 @@ e0,7c,0				36		send return
 70,10,85			22		push pushtemp r85
 76,b0,6a			21		push numeric r6a
 b6,90,72			21		rb6 sjump push
-87,78,2e			20		pop push r2e
+87,78,2e			20		pop push loadLiteral
 14,76,b0			20		r14 push numeric
 81,1,78				20		r81 r1 push
 70,10,e0			20		push pushtemp re0
